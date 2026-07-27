@@ -1,0 +1,13 @@
+Hyeda Amir,928,Medical,okada,3456789,female,1101,A
+hyeda,891,Medical,gujanwala,23737848,Female,1102,A
+Amna,900,Medical,lahore,8985959,Female,1103,A
+amna,700,Medical,lahoe,984092384,Male,1104,A
+Mehak Muzzamil,1020,Engineering,Pasroor,1234567,female,1201,B
+Ariba Ali,1035,Engineering,qila,98765432,female,1202,B
+Fizza,1100,ICS,Gujranwala,764236476,Female,1301,C
+Zainab,850,ICS,gujranawala,456789,female,1302,C
+Noor,560,ICS,Lahore,98765432,female,1303,C
+hyeda,828,ICS,gujranwala,939848947,Female,1304,C
+Amna,800,ICS,sialkot,31203801928,Female,1305,C
+Habeeb,645,FA,talawandi,4567890,male,1401,D
+zara,901,FA,multan,64566654,Female,1402,D
